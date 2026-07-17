@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580480318480",
+    "project_id": "geomemo-21bc2",
+    "storage_bucket": "geomemo-21bc2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580480318480:android:8dbfb622b207d548cb9e95",
+        "android_client_info": {
+          "package_name": "com.example.geomemo_v"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVsjpAROpsKQKViFJ7DA5PIjIdLQDA5o0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
